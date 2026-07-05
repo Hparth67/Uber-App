@@ -16,7 +16,7 @@
     <groupId>com.rideshare</groupId>
     <artifactId>matching-service</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <n>matching-service</n>
+    <name>matching-service</name>
     <description>Matching Service for RideShare Platform</description>
 
     <properties>
